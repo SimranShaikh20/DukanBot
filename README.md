@@ -329,7 +329,7 @@ The OpenClaw webhook URL is stored **per user** in Supabase — not in `.env`.
 
 | Dashboard | Orders | OpenClaw Setup |
 |---|---|---|
-| ![dashboard](./screenshots/dashboard.png) | ![orders](./screenshots/orders.png) | ![openclaw](./screenshots/openclaw-setup.png) |
+| ![dashboard](.photo/Screenshot 2026-04-24 160653.png) | ![orders](.photo/Screenshot 2026-04-24 160629.png) | ![openclaw](./photo/Screenshot 2026-04-24 161125.png) | [Payment Status](photo/Screenshot 2026-04-24 161039.png)
 
 ---
 
